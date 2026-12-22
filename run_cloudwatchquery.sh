@@ -17,6 +17,23 @@ set -euo pipefail
 
 REGION=us-east-2
 
+## start of the query window: one year back (plain arithmetic so it works on macOS and Linux)
+now() { date -u +%s; }
+YEAR=31536000
+
+## Potential bot clients: user agents that say so, plus any addresses listed in BOT_IPS
+## (comma separated, set in .env so that no address is committed).
+BOT_FILTER='tolower(ua) like /bot|crawler|spider/'
+BOT_IPS="${BOT_IPS:-}"
+BOT_IPS="${BOT_IPS// /}"
+if [ -n "$BOT_IPS" ]; then
+  if ! [[ "$BOT_IPS" =~ ^[0-9a-fA-F.:,]+$ ]]; then
+    echo "ERROR: BOT_IPS must be a comma separated list of IP addresses" >&2
+    exit 1
+  fi
+  BOT_FILTER="($BOT_FILTER or ip in [\"${BOT_IPS//,/\",\"}\"])"
+fi
+
 ## App Runner puts a service id in the log group path and makes a new one if the service is
 ## recreated, so find the current "application" group by most recent activity, don't hardcode it.
 active_log_group() {  # $1 = service name
@@ -39,8 +56,8 @@ run_insights() {  # $1 = log group, $2 = query string, $3 = output file
   local qid status
   qid=$(aws logs start-query --region "$REGION" \
       --log-group-name "$1" \
-      --start-time "$(date -u -v-1y +%s)" \
-      --end-time "$(date -u +%s)" \
+      --start-time "$(( $(now) - YEAR ))" \
+      --end-time "$(now)" \
       --query-string "$2" \
       --query 'queryId' --output text)
   echo "Query started (id: $qid) -> $3, please hold ..."
@@ -51,6 +68,7 @@ run_insights() {  # $1 = log group, $2 = query string, $3 = output file
   done
   aws logs get-query-results --region "$REGION" --query-id "$qid" --output json > "$3"
   echo "  done ($status)"
+  [ "$status" = "Complete" ]
 }
 
 PROD_LG="$(active_log_group neoapi-prod)"
@@ -67,16 +85,47 @@ run_insights "$PROD_LG" \
    | stats count(*) as calls, sum(bytes) as volume by strcontains(path, "dojo") as explorerCall, bin(1d) as date' \
   log_run.json
 
-## Specific calls: counts per endpoint. path is the full url (query string and all) -- Logs
-## Insights won't let us alias a computed group back to "path", so we keep it whole here and the
-## report strips the query string / trailing ids / case on its side (same as it already does).
+## Specific calls: counts per endpoint. The query string and trailing ids are dropped here
+## (as "route") so that the result stays under the 10,000 row limit.
+ROUTE='parse path /^(?<route>[^?]*?)(\/[0-9,]*)?(\?|$)/'
 run_insights "$PROD_LG" \
-  'filter type = "access" and status >= 200 and status < 300
-   | stats count(*) as calls by path
-   | sort calls desc' \
+  "filter type = \"access\" and status >= 200 and status < 300
+   | $ROUTE
+   | stats count(*) as calls by route
+   | sort calls desc
+   | limit 10000" \
   log_run_calls.json
 
-echo "Wrote log_run.json and log_run_calls.json"
+## The same two summaries for the potential bot clients only, so the report can subtract them.
+run_insights "$PROD_LG" \
+  "filter type = \"access\" and status >= 200 and status < 300 and (method = \"GET\" or method = \"POST\")
+   | filter $BOT_FILTER
+   | stats count(*) as calls, sum(bytes) as volume by strcontains(path, \"dojo\") as explorerCall, bin(1d) as date
+   | limit 10000" \
+  log_run_bots.json
+
+run_insights "$PROD_LG" \
+  "filter type = \"access\" and status >= 200 and status < 300
+   | filter $BOT_FILTER
+   | $ROUTE
+   | stats count(*) as calls by route
+   | sort calls desc
+   | limit 10000" \
+  log_run_bot_paths.json
+
+## Calls by client (user agent), for all traffic and for the potential bots, so the report can
+## group them and subtract. User agents can hold contact addresses, so these files are gitignored.
+CLIENTS='stats count(*) as calls by ua, strcontains(path, "dojo") as explorerCall
+   | sort calls desc
+   | limit 10000'
+SUCCESS='filter type = "access" and status >= 200 and status < 300 and (method = "GET" or method = "POST")'
+run_insights "$PROD_LG" "$SUCCESS
+   | $CLIENTS" log_run_clients.json
+run_insights "$PROD_LG" "$SUCCESS
+   | filter $BOT_FILTER
+   | $CLIENTS" log_run_bot_clients.json
+
+echo "Wrote the log_run*.json files"
 
 ## Tilia is still on the old setup -- its logs go to a file, not CloudWatch, so these can't run
 ## yet. Keeping them here as a reminder: once the Tilia API logs JSON to stdout like neoapi does,

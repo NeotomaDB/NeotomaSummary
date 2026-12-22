@@ -238,24 +238,57 @@ Neotoma relies on significant the efforts of a volunteer group of data stewards 
 
 # Rich per-request data (calls, bytes, explorer split) from the App Runner JSON access logs.
 # Only exists from 2026-07-16 on; the long-run totals come from metrics (pullLog, below).
-pullLogRich <- jsonlite::fromJSON('log_run.json')['results']$results %>%
-  purrr::map(function(x) tidyr::pivot_wider(x,names_from=field)) %>%
-  bind_rows() %>%
-  mutate(date = lubridate::date(date),
-    calls = as.integer(calls),
-    volume = as.integer(volume))
+read_insights <- function(file) {
+  jsonlite::fromJSON(file)$results %>%
+    purrr::map(function(x) tidyr::pivot_wider(x, names_from=field)) %>%
+    bind_rows()
+}
 
-# strip the query string
-pullCalls <- jsonlite::fromJSON('log_run_calls.json')['results']$results %>%
-  purrr::map(function(x) tidyr::pivot_wider(x,names_from=field)) %>%
-  bind_rows() %>%
-  mutate(calls = as.integer(calls),
-    path = stringr::str_replace(path, '\\?.*$', ''),
-    path = stringr::str_replace(path, '/[0-9,]*$', ''),
-    path = tolower(path)) %>%
-  group_by(path) %>%
-  summarize(fullcount = sum(calls)) %>%
-  arrange(desc(fullcount))
+clean_paths <- function(calls) {
+  calls %>%
+    mutate(path = stringr::str_replace(route, '\\?.*$', ''),
+      path = stringr::str_replace(path, '/[0-9,]*$', ''),
+      path = tolower(path),
+      calls = as.integer(calls)) %>%
+    group_by(path) %>%
+    summarize(fullcount = sum(calls))
+}
+
+daily_calls <- function(file) {
+  read_insights(file) %>%
+    mutate(date = lubridate::date(date),
+      calls = as.integer(calls),
+      volume = as.numeric(volume))
+}
+
+pullLogRich <- daily_calls('log_run.json')
+pullCalls <- clean_paths(read_insights('log_run_calls.json'))
+
+# Potential bot traffic (see run_cloudwatchquery.sh), removed from the request log figures.
+botDaily <- read_insights('log_run_bots.json')
+botCalls <- 0
+botStart <- NA
+botEnd <- NA
+if (nrow(botDaily) > 0) {
+  botDaily <- daily_calls('log_run_bots.json')
+  botCalls <- sum(botDaily$calls)
+  botStart <- min(botDaily$date)
+  botEnd <- max(botDaily$date)
+
+  pullLogRich <- pullLogRich %>%
+    left_join(botDaily %>% rename(botcalls = calls, botvolume = volume),
+              by = c('date', 'explorerCall')) %>%
+    mutate(calls = calls - coalesce(botcalls, 0L),
+      volume = volume - coalesce(botvolume, 0))
+
+  pullCalls <- pullCalls %>%
+    left_join(clean_paths(read_insights('log_run_bot_paths.json')) %>% rename(botcount = fullcount),
+              by = 'path') %>%
+    mutate(fullcount = fullcount - coalesce(botcount, 0L)) %>%
+    filter(fullcount > 0) %>%
+    select(path, fullcount)
+}
+pullCalls <- arrange(pullCalls, desc(fullcount))
 
 ggplot(pullLogRich) +
   geom_bar(aes(x = date,
@@ -270,7 +303,7 @@ ggplot(pullLogRich) +
 
 ```
 
-```{r pullLogs2, echo=FALSE, fig.caption="- Volume of API calls to API and Tilia servers, aggregated by day over the last 8 months."}
+```{r pullLogs2, echo=FALSE, fig.caption="- Volume of API calls to API and Tilia servers, aggregated by day over the last 12 months."}
 
 # Daily totals per service from App Runner metrics -- the long history back to the Nov 2025
 # migration, including the pre-2026-07-16 stretch when access logs still went to a file.
@@ -282,9 +315,65 @@ pullLog <- jsonlite::fromJSON('log_run_all.json')['results']$results %>%
     calls_2xx = as.integer(calls_2xx))
 ```
 
-In the last 8 months, there have been a total of `r p(sum(pullLog$calls_2xx))` calls to the Neotoma API. These include calls to the core API ([`api.neotomadb.org`](https://api.neotomadb.org)), calls to support the Neotoma Landing Pages ([`data.neotomadb.org`](https://data.neotomadb.org)) and calls to support Neotoma Explorer ([`apps.neotomadb.org/explorer`](https://data.neotomadb.org)).
+```{r apiTotals}
+neoLog <- filter(pullLog, service == 'neoapi-prod')
+allCalls <- sum(neoLog$calls_2xx)
+tiliaCalls <- sum(filter(pullLog, service == 'neoapi-tprod')$calls_2xx)
+```
 
-Since structured request logging began on 2026-07-16, the API has served `r p(floor(sum(pullLogRich$volume, na.rm=TRUE) / 1000000000))` GB of data. The per-endpoint and data-volume figures below come from those request logs and so cover 2026-07-16 onward, growing over time; the total call count above reaches back to the November 2025 App Runner migration via CloudWatch metrics, because before 2026-07-16 the API's request logs were written to a file and never reached CloudWatch.
+In the last 12 months, there have been a total of `r p(allCalls - botCalls + tiliaCalls)` successful calls to Neotoma web services, not counting potential bot traffic (see below): `r p(allCalls - botCalls)` to the Neotoma API and `r p(tiliaCalls)` to the Tilia API. The Neotoma API calls include calls to the core API ([`api.neotomadb.org`](https://api.neotomadb.org)), calls to support the Neotoma Landing Pages ([`data.neotomadb.org`](https://data.neotomadb.org)) and calls to support Neotoma Explorer ([`apps.neotomadb.org/explorer`](https://data.neotomadb.org)).
+
+#### Calls by Client
+
+```{r callClients}
+# Group by what the client reports about itself. Explorer is recognised by its request path.
+by_client <- function(file) {
+  calls <- read_insights(file)
+  if (nrow(calls) == 0) return(data.frame(client = character(), calls = integer()))
+  if (!'ua' %in% names(calls)) calls$ua <- NA
+  calls %>%
+    mutate(ua = tolower(coalesce(ua, '')),
+      client = case_when(
+        explorerCall == '1' ~ 'Neotoma Explorer',
+        grepl('neotoma2', ua) ~ 'neotoma2 R package',
+        grepl('r-curl|httr|^r \\(', ua) ~ 'Other R scripts',
+        grepl('python|aiohttp|httpx', ua) ~ 'Python scripts',
+        grepl('^curl|^libcurl|wget', ua) ~ 'Command line tools',
+        grepl('mozilla', ua) ~ 'Web browsers (including Landing Pages)',
+        TRUE ~ 'Other or not identified')) %>%
+    group_by(client) %>%
+    summarize(calls = sum(as.integer(calls)))
+}
+
+# Tilia has its own logs, so its count comes from the daily metrics over the same period.
+clients <- by_client('log_run_clients.json') %>%
+  left_join(by_client('log_run_bot_clients.json') %>% rename(botcalls = calls), by = 'client') %>%
+  mutate(calls = calls - coalesce(botcalls, 0L)) %>%
+  select(client, calls) %>%
+  bind_rows(data.frame(client = 'Tilia',
+                       calls = sum(filter(pullLog, service == 'neoapi-tprod',
+                                          date >= min(pullLogRich$date))$calls_2xx))) %>%
+  arrange(desc(calls)) %>%
+  mutate(percent = round(100 * calls / sum(calls), 1))
+
+DT::datatable(clients,
+  colnames = c('Client', 'Calls', 'Percent'),
+  rownames = FALSE,
+  caption = htmltools::tags$caption(
+    style = 'caption-side: top; text-align: left;',
+    "Table: ", htmltools::em(paste0("Successful calls by client since ", min(pullLogRich$date), ", without potential bot traffic."))
+  ),
+  options = list(dom = 't')) %>%
+  DT::formatRound('calls', digits = 0)
+```
+
+Client details come from the request logs, so this breakdown starts on `r min(pullLogRich$date)` and adds up to less than the 12 month total above. Clients are grouped by what they report about themselves.
+
+Since structured request logging began on 2026-07-16, the API has served `r p(floor(sum(pullLogRich$volume, na.rm=TRUE) / 1000000000))` GB of data. The per-endpoint and data-volume figures come from those request logs and so cover 2026-07-16 onward, growing over time. The total call count above comes from CloudWatch metrics, which also cover the earlier period.
+
+#### Potential Bot Traffic
+
+`r if (botCalls > 0) paste0("A total of ", p(botCalls), " successful calls (", round(100 * botCalls / allCalls, 1), "% of the 12 month total), made between ", botStart, " and ", botEnd, ", are potentially automated (bot) traffic. They have been removed from the Neotoma API figures in this section. Calls are marked this way when the client identifies itself as a bot or crawler, or when it comes from an address flagged for an unusually high request volume. This is not a finding of misuse: some of these calls may be legitimate research use.") else "No calls were marked as potential bot traffic."` Bot traffic can only be identified in the request logs (from 2026-07-16), and calls to the Tilia API are not filtered.
 
 #### Specific API Calls
 
@@ -683,21 +772,17 @@ This is also likely the result of failed uploads during the Tilia upload process
 ### Stewards & Tilia Usage
 
 ```{r tiliaLogs, echo=FALSE, eval=TRUE}
-logTime <- jsonlite::fromJSON('log_run_tilia.json')['results'][[1]] %>%
-  purrr::map(function(x) tidyr::pivot_wider(x, names_from=field)) %>%
-  bind_rows() %>%
-  mutate(date = lubridate::date(date),
-    calls = as.integer(calls))
+# Successful (2xx) calls per day from App Runner metrics, from 2026 on.
+logTime <- pullLog %>%
+  filter(service == 'neoapi-tprod', date >= as.Date('2026-01-01'))
 
 ggplot(logTime) +
   geom_bar(aes(x = date, 
-               y = calls),
-           position = 'stack', 
+               y = calls_2xx),
            stat = 'identity') +
-  scale_fill_viridis_d() +
   theme_tufte() +
   scale_y_sqrt() +
   labs(y = 'Total Tilia Calls by Day', x= 'Date of Tilia Access')
 ```
 
-A total of `r p(sum(logTime$calls))` calls to the Tilia API were made since `r min(logTime$date)`.
+A total of `r p(sum(logTime$calls_2xx))` successful calls to the Tilia API were made between `r min(logTime$date)` and `r max(logTime$date)`. These figures include all traffic: the Tilia logs do not identify the client, so bot traffic cannot be filtered out.

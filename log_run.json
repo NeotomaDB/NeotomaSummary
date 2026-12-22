@@ -1,5 +1,2868 @@
 {
+    "queryLanguage": "CWLI",
     "results": [
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-22 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "8223"
+            },
+            {
+                "field": "volume",
+                "value": "2126574218"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-21 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5910"
+            },
+            {
+                "field": "volume",
+                "value": "1887682800"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-20 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "1804"
+            },
+            {
+                "field": "volume",
+                "value": "817999213"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-19 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "1647"
+            },
+            {
+                "field": "volume",
+                "value": "656689980"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-18 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "6433"
+            },
+            {
+                "field": "volume",
+                "value": "3083435900"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-17 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3305"
+            },
+            {
+                "field": "volume",
+                "value": "1384224801"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-16 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4906"
+            },
+            {
+                "field": "volume",
+                "value": "1726972146"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-15 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4329"
+            },
+            {
+                "field": "volume",
+                "value": "1789202092"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-14 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4300"
+            },
+            {
+                "field": "volume",
+                "value": "1696091193"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-13 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3270"
+            },
+            {
+                "field": "volume",
+                "value": "1402297417"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-12 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3886"
+            },
+            {
+                "field": "volume",
+                "value": "1875070760"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-11 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3359"
+            },
+            {
+                "field": "volume",
+                "value": "1485591668"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-10 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3148"
+            },
+            {
+                "field": "volume",
+                "value": "1281286325"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-09 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4413"
+            },
+            {
+                "field": "volume",
+                "value": "2052689732"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-08 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3415"
+            },
+            {
+                "field": "volume",
+                "value": "1327823127"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-07 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3460"
+            },
+            {
+                "field": "volume",
+                "value": "1120108426"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-06 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2273"
+            },
+            {
+                "field": "volume",
+                "value": "743020708"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-05 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2062"
+            },
+            {
+                "field": "volume",
+                "value": "783421460"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-04 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3045"
+            },
+            {
+                "field": "volume",
+                "value": "1115198022"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-03 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5886"
+            },
+            {
+                "field": "volume",
+                "value": "1962267594"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-02 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "6804"
+            },
+            {
+                "field": "volume",
+                "value": "2198493145"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-01 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3831"
+            },
+            {
+                "field": "volume",
+                "value": "1273510966"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-30 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3919"
+            },
+            {
+                "field": "volume",
+                "value": "1160042789"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-29 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2245"
+            },
+            {
+                "field": "volume",
+                "value": "755144780"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-28 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5079"
+            },
+            {
+                "field": "volume",
+                "value": "1442355225"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-27 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3116"
+            },
+            {
+                "field": "volume",
+                "value": "1156267898"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-26 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4917"
+            },
+            {
+                "field": "volume",
+                "value": "1311052507"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-25 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3275"
+            },
+            {
+                "field": "volume",
+                "value": "1145285066"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-24 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "9031"
+            },
+            {
+                "field": "volume",
+                "value": "2110136669"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-23 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4376"
+            },
+            {
+                "field": "volume",
+                "value": "1606629454"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-22 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3759"
+            },
+            {
+                "field": "volume",
+                "value": "1471452291"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-21 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3424"
+            },
+            {
+                "field": "volume",
+                "value": "1540282344"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-20 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "8485"
+            },
+            {
+                "field": "volume",
+                "value": "1495306889"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-19 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5882"
+            },
+            {
+                "field": "volume",
+                "value": "1876535905"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-18 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4553"
+            },
+            {
+                "field": "volume",
+                "value": "2047078439"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-17 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "6430"
+            },
+            {
+                "field": "volume",
+                "value": "2834340364"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-16 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4839"
+            },
+            {
+                "field": "volume",
+                "value": "1648343098"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-15 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3192"
+            },
+            {
+                "field": "volume",
+                "value": "1575528342"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-14 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2827"
+            },
+            {
+                "field": "volume",
+                "value": "1566714010"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-13 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4324"
+            },
+            {
+                "field": "volume",
+                "value": "1512034269"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-12 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3757"
+            },
+            {
+                "field": "volume",
+                "value": "1389088603"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-11 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "7990"
+            },
+            {
+                "field": "volume",
+                "value": "2048897781"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-10 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "7973"
+            },
+            {
+                "field": "volume",
+                "value": "3130360882"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-09 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5875"
+            },
+            {
+                "field": "volume",
+                "value": "1807631644"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-08 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2550"
+            },
+            {
+                "field": "volume",
+                "value": "1208610260"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-07 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2322"
+            },
+            {
+                "field": "volume",
+                "value": "1215964699"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-06 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3388"
+            },
+            {
+                "field": "volume",
+                "value": "1430703248"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-05 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3613"
+            },
+            {
+                "field": "volume",
+                "value": "1438912291"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-04 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4156"
+            },
+            {
+                "field": "volume",
+                "value": "1472158523"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-03 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4562"
+            },
+            {
+                "field": "volume",
+                "value": "1327657923"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-02 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2950"
+            },
+            {
+                "field": "volume",
+                "value": "1033413699"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-01 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2019"
+            },
+            {
+                "field": "volume",
+                "value": "1075071212"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-31 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2764"
+            },
+            {
+                "field": "volume",
+                "value": "1169625138"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-30 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2373"
+            },
+            {
+                "field": "volume",
+                "value": "1020344485"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-29 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3479"
+            },
+            {
+                "field": "volume",
+                "value": "1272732585"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-28 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4389"
+            },
+            {
+                "field": "volume",
+                "value": "1636421550"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-27 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2962"
+            },
+            {
+                "field": "volume",
+                "value": "1063892298"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-26 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3919"
+            },
+            {
+                "field": "volume",
+                "value": "1668951309"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-25 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "1375"
+            },
+            {
+                "field": "volume",
+                "value": "556899029"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-24 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "1510"
+            },
+            {
+                "field": "volume",
+                "value": "521287453"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-23 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5556"
+            },
+            {
+                "field": "volume",
+                "value": "891808275"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-22 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5184"
+            },
+            {
+                "field": "volume",
+                "value": "1584634220"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-21 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3467"
+            },
+            {
+                "field": "volume",
+                "value": "1107845927"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-20 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2221"
+            },
+            {
+                "field": "volume",
+                "value": "1061961105"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-19 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5041"
+            },
+            {
+                "field": "volume",
+                "value": "1231491351"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-18 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2961"
+            },
+            {
+                "field": "volume",
+                "value": "880383264"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-17 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3394"
+            },
+            {
+                "field": "volume",
+                "value": "1255035914"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-16 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3435"
+            },
+            {
+                "field": "volume",
+                "value": "1104974145"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-15 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4149"
+            },
+            {
+                "field": "volume",
+                "value": "1179486442"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-14 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2872"
+            },
+            {
+                "field": "volume",
+                "value": "1170632532"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-13 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5721"
+            },
+            {
+                "field": "volume",
+                "value": "992337033"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-12 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "7564"
+            },
+            {
+                "field": "volume",
+                "value": "1051065995"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-11 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4693"
+            },
+            {
+                "field": "volume",
+                "value": "879656824"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-10 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2166"
+            },
+            {
+                "field": "volume",
+                "value": "834141738"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-09 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2479"
+            },
+            {
+                "field": "volume",
+                "value": "1061925955"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-08 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2644"
+            },
+            {
+                "field": "volume",
+                "value": "1096857311"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-07 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2991"
+            },
+            {
+                "field": "volume",
+                "value": "1081069109"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-06 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4858"
+            },
+            {
+                "field": "volume",
+                "value": "1702233329"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-05 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4843"
+            },
+            {
+                "field": "volume",
+                "value": "2117753606"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-04 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3269"
+            },
+            {
+                "field": "volume",
+                "value": "988935502"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-03 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "6612"
+            },
+            {
+                "field": "volume",
+                "value": "799335164"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-02 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "8473"
+            },
+            {
+                "field": "volume",
+                "value": "1092934394"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-01 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4944"
+            },
+            {
+                "field": "volume",
+                "value": "1365172654"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-30 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3571"
+            },
+            {
+                "field": "volume",
+                "value": "1312359325"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-29 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3672"
+            },
+            {
+                "field": "volume",
+                "value": "1094810968"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-28 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4907"
+            },
+            {
+                "field": "volume",
+                "value": "1357784839"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-27 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3778"
+            },
+            {
+                "field": "volume",
+                "value": "894808561"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-26 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2444"
+            },
+            {
+                "field": "volume",
+                "value": "892784803"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-25 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2775"
+            },
+            {
+                "field": "volume",
+                "value": "1072549518"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-24 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5112"
+            },
+            {
+                "field": "volume",
+                "value": "1455401339"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-23 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "9071"
+            },
+            {
+                "field": "volume",
+                "value": "1753372547"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-22 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5358"
+            },
+            {
+                "field": "volume",
+                "value": "1558541982"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-21 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5168"
+            },
+            {
+                "field": "volume",
+                "value": "1645981644"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-20 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2985"
+            },
+            {
+                "field": "volume",
+                "value": "1220174438"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-19 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2761"
+            },
+            {
+                "field": "volume",
+                "value": "1130973214"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-18 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3416"
+            },
+            {
+                "field": "volume",
+                "value": "1242652881"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-17 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3501"
+            },
+            {
+                "field": "volume",
+                "value": "1403501518"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-16 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4282"
+            },
+            {
+                "field": "volume",
+                "value": "1693867031"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-15 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4280"
+            },
+            {
+                "field": "volume",
+                "value": "1626988365"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-14 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3394"
+            },
+            {
+                "field": "volume",
+                "value": "1451407954"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-13 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2639"
+            },
+            {
+                "field": "volume",
+                "value": "1230044801"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-12 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2372"
+            },
+            {
+                "field": "volume",
+                "value": "1086169727"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-11 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4181"
+            },
+            {
+                "field": "volume",
+                "value": "1330024345"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-10 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3318"
+            },
+            {
+                "field": "volume",
+                "value": "1203101436"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-09 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2992"
+            },
+            {
+                "field": "volume",
+                "value": "955531042"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-08 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2724"
+            },
+            {
+                "field": "volume",
+                "value": "853588459"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-07 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2600"
+            },
+            {
+                "field": "volume",
+                "value": "791871337"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-06 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2183"
+            },
+            {
+                "field": "volume",
+                "value": "785822248"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-05 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "1753"
+            },
+            {
+                "field": "volume",
+                "value": "757399848"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-04 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4079"
+            },
+            {
+                "field": "volume",
+                "value": "1575084744"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-03 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2575"
+            },
+            {
+                "field": "volume",
+                "value": "1028229566"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-02 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3667"
+            },
+            {
+                "field": "volume",
+                "value": "1333593371"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-01 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3024"
+            },
+            {
+                "field": "volume",
+                "value": "1335591517"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-31 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5531"
+            },
+            {
+                "field": "volume",
+                "value": "2389443349"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-30 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2373"
+            },
+            {
+                "field": "volume",
+                "value": "826241040"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-29 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2173"
+            },
+            {
+                "field": "volume",
+                "value": "1059400150"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-28 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4121"
+            },
+            {
+                "field": "volume",
+                "value": "1411729232"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-27 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4481"
+            },
+            {
+                "field": "volume",
+                "value": "1399161350"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-26 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2938"
+            },
+            {
+                "field": "volume",
+                "value": "643466998"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-25 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2322"
+            },
+            {
+                "field": "volume",
+                "value": "405454364"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-24 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2250"
+            },
+            {
+                "field": "volume",
+                "value": "758682021"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-23 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "1797"
+            },
+            {
+                "field": "volume",
+                "value": "836410724"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-22 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "1291"
+            },
+            {
+                "field": "volume",
+                "value": "656409155"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-21 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3422"
+            },
+            {
+                "field": "volume",
+                "value": "920321749"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-20 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2398"
+            },
+            {
+                "field": "volume",
+                "value": "1032206652"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-19 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3165"
+            },
+            {
+                "field": "volume",
+                "value": "1083695437"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-18 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2528"
+            },
+            {
+                "field": "volume",
+                "value": "977357805"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-17 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2941"
+            },
+            {
+                "field": "volume",
+                "value": "1069925326"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-16 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2419"
+            },
+            {
+                "field": "volume",
+                "value": "936497165"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-15 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "1991"
+            },
+            {
+                "field": "volume",
+                "value": "1011136781"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-14 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2957"
+            },
+            {
+                "field": "volume",
+                "value": "1155933293"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-13 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2384"
+            },
+            {
+                "field": "volume",
+                "value": "930097194"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-12 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3471"
+            },
+            {
+                "field": "volume",
+                "value": "1348059345"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-11 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2808"
+            },
+            {
+                "field": "volume",
+                "value": "1264399514"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-10 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3358"
+            },
+            {
+                "field": "volume",
+                "value": "1198760021"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-09 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2289"
+            },
+            {
+                "field": "volume",
+                "value": "1062370775"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-08 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3574"
+            },
+            {
+                "field": "volume",
+                "value": "1138763856"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-07 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "6785"
+            },
+            {
+                "field": "volume",
+                "value": "1262736254"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-06 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3892"
+            },
+            {
+                "field": "volume",
+                "value": "1336014170"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-05 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2554"
+            },
+            {
+                "field": "volume",
+                "value": "1120165094"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-04 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3274"
+            },
+            {
+                "field": "volume",
+                "value": "1268965529"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-03 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3117"
+            },
+            {
+                "field": "volume",
+                "value": "980331841"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-02 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2203"
+            },
+            {
+                "field": "volume",
+                "value": "929778817"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-01 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4752"
+            },
+            {
+                "field": "volume",
+                "value": "854756744"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-31 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3287"
+            },
+            {
+                "field": "volume",
+                "value": "938297279"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-30 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2240"
+            },
+            {
+                "field": "volume",
+                "value": "808122730"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-29 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3366"
+            },
+            {
+                "field": "volume",
+                "value": "767779334"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-28 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2114"
+            },
+            {
+                "field": "volume",
+                "value": "803189348"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-27 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2049"
+            },
+            {
+                "field": "volume",
+                "value": "826892883"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-26 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "1375"
+            },
+            {
+                "field": "volume",
+                "value": "664726549"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-25 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3256"
+            },
+            {
+                "field": "volume",
+                "value": "767992420"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-24 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "1952"
+            },
+            {
+                "field": "volume",
+                "value": "719274187"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-23 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2826"
+            },
+            {
+                "field": "volume",
+                "value": "1081501682"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-22 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2502"
+            },
+            {
+                "field": "volume",
+                "value": "772307705"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-21 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2433"
+            },
+            {
+                "field": "volume",
+                "value": "779477588"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-20 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2107"
+            },
+            {
+                "field": "volume",
+                "value": "842973146"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-19 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "1551"
+            },
+            {
+                "field": "volume",
+                "value": "705156017"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-18 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2204"
+            },
+            {
+                "field": "volume",
+                "value": "745804589"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-17 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2232"
+            },
+            {
+                "field": "volume",
+                "value": "829518735"
+            }
+        ],
         [
             {
                 "field": "explorerCall",
@@ -11,11 +2874,2873 @@
             },
             {
                 "field": "calls",
-                "value": "120"
+                "value": "421"
             },
             {
                 "field": "volume",
-                "value": "26841645"
+                "value": "153117714"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-22 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "135574"
+            },
+            {
+                "field": "volume",
+                "value": "10966640118"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-21 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "37282"
+            },
+            {
+                "field": "volume",
+                "value": "1627624812"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-20 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "30061"
+            },
+            {
+                "field": "volume",
+                "value": "4155649540"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-19 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "18135"
+            },
+            {
+                "field": "volume",
+                "value": "4015708085"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-18 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "31215"
+            },
+            {
+                "field": "volume",
+                "value": "4501013355"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-17 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "20635"
+            },
+            {
+                "field": "volume",
+                "value": "2995815558"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-16 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "22677"
+            },
+            {
+                "field": "volume",
+                "value": "4958758650"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-15 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "22514"
+            },
+            {
+                "field": "volume",
+                "value": "5199979757"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-14 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "35511"
+            },
+            {
+                "field": "volume",
+                "value": "1778317649"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-13 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "17214"
+            },
+            {
+                "field": "volume",
+                "value": "1290726576"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-12 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "34645"
+            },
+            {
+                "field": "volume",
+                "value": "9763300821"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-11 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "16652"
+            },
+            {
+                "field": "volume",
+                "value": "2889863570"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-10 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "22293"
+            },
+            {
+                "field": "volume",
+                "value": "7158499807"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-09 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "18260"
+            },
+            {
+                "field": "volume",
+                "value": "2544201488"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-08 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "14136"
+            },
+            {
+                "field": "volume",
+                "value": "1771739514"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-07 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "22042"
+            },
+            {
+                "field": "volume",
+                "value": "2262204802"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-06 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "28401"
+            },
+            {
+                "field": "volume",
+                "value": "763794931"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-05 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "23377"
+            },
+            {
+                "field": "volume",
+                "value": "1220449116"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-04 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "21261"
+            },
+            {
+                "field": "volume",
+                "value": "2966171187"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-03 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "32803"
+            },
+            {
+                "field": "volume",
+                "value": "4498093347"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-02 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "26814"
+            },
+            {
+                "field": "volume",
+                "value": "2317281033"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-12-01 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "31192"
+            },
+            {
+                "field": "volume",
+                "value": "2135551586"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-30 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "27497"
+            },
+            {
+                "field": "volume",
+                "value": "1556777318"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-29 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "21858"
+            },
+            {
+                "field": "volume",
+                "value": "1512524536"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-28 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "38853"
+            },
+            {
+                "field": "volume",
+                "value": "4378072635"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-27 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "68154"
+            },
+            {
+                "field": "volume",
+                "value": "8110444978"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-26 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "27710"
+            },
+            {
+                "field": "volume",
+                "value": "1159675805"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-25 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "38701"
+            },
+            {
+                "field": "volume",
+                "value": "3474066189"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-24 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "27959"
+            },
+            {
+                "field": "volume",
+                "value": "5320541731"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-23 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "42160"
+            },
+            {
+                "field": "volume",
+                "value": "6029315440"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-22 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "21745"
+            },
+            {
+                "field": "volume",
+                "value": "1523854775"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-21 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "27922"
+            },
+            {
+                "field": "volume",
+                "value": "2667200308"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-20 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "35780"
+            },
+            {
+                "field": "volume",
+                "value": "4003091001"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-19 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "31564"
+            },
+            {
+                "field": "volume",
+                "value": "6535721849"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-18 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "22423"
+            },
+            {
+                "field": "volume",
+                "value": "2091542641"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-17 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "84591"
+            },
+            {
+                "field": "volume",
+                "value": "6511616543"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-16 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "20801"
+            },
+            {
+                "field": "volume",
+                "value": "2647304603"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-15 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "24285"
+            },
+            {
+                "field": "volume",
+                "value": "1866729575"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-14 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "13191"
+            },
+            {
+                "field": "volume",
+                "value": "1582610270"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-13 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "24464"
+            },
+            {
+                "field": "volume",
+                "value": "3140197174"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-12 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "24776"
+            },
+            {
+                "field": "volume",
+                "value": "5523637906"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-11 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "32172"
+            },
+            {
+                "field": "volume",
+                "value": "5905762410"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-10 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "30774"
+            },
+            {
+                "field": "volume",
+                "value": "4637604661"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-09 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "24592"
+            },
+            {
+                "field": "volume",
+                "value": "4068396119"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-08 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "24032"
+            },
+            {
+                "field": "volume",
+                "value": "4512777108"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-07 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "8870"
+            },
+            {
+                "field": "volume",
+                "value": "1447409199"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-06 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "13930"
+            },
+            {
+                "field": "volume",
+                "value": "3615557722"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-05 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "33540"
+            },
+            {
+                "field": "volume",
+                "value": "4718061431"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-04 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "29455"
+            },
+            {
+                "field": "volume",
+                "value": "3691594913"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-03 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "28182"
+            },
+            {
+                "field": "volume",
+                "value": "11878075846"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-02 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "23615"
+            },
+            {
+                "field": "volume",
+                "value": "5338279284"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-11-01 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "10947"
+            },
+            {
+                "field": "volume",
+                "value": "1329543228"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-31 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "19239"
+            },
+            {
+                "field": "volume",
+                "value": "3063540410"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-30 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "14323"
+            },
+            {
+                "field": "volume",
+                "value": "1844791301"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-29 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "6456"
+            },
+            {
+                "field": "volume",
+                "value": "498493694"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-28 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "65279"
+            },
+            {
+                "field": "volume",
+                "value": "1651792289"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-27 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5014"
+            },
+            {
+                "field": "volume",
+                "value": "2038430570"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-26 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "12669"
+            },
+            {
+                "field": "volume",
+                "value": "806126041"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-25 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "6884"
+            },
+            {
+                "field": "volume",
+                "value": "549559127"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-24 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "21322"
+            },
+            {
+                "field": "volume",
+                "value": "3862936215"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-23 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "23444"
+            },
+            {
+                "field": "volume",
+                "value": "3729381007"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-22 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "10459"
+            },
+            {
+                "field": "volume",
+                "value": "2441335540"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-21 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "26373"
+            },
+            {
+                "field": "volume",
+                "value": "2325831910"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-20 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "28696"
+            },
+            {
+                "field": "volume",
+                "value": "2814566586"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-19 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "12670"
+            },
+            {
+                "field": "volume",
+                "value": "573267803"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-18 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "16074"
+            },
+            {
+                "field": "volume",
+                "value": "1627116867"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-17 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "41390"
+            },
+            {
+                "field": "volume",
+                "value": "3516140903"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-16 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "35063"
+            },
+            {
+                "field": "volume",
+                "value": "2726259552"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-15 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "32574"
+            },
+            {
+                "field": "volume",
+                "value": "1861614515"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-14 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "8669"
+            },
+            {
+                "field": "volume",
+                "value": "1044749748"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-13 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "7533"
+            },
+            {
+                "field": "volume",
+                "value": "1700819784"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-12 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "11704"
+            },
+            {
+                "field": "volume",
+                "value": "4978727391"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-11 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "22749"
+            },
+            {
+                "field": "volume",
+                "value": "2150629945"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-10 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "15539"
+            },
+            {
+                "field": "volume",
+                "value": "1086412386"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-09 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3152"
+            },
+            {
+                "field": "volume",
+                "value": "157460104"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-08 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "20933"
+            },
+            {
+                "field": "volume",
+                "value": "1879035155"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-07 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "12418"
+            },
+            {
+                "field": "volume",
+                "value": "1833780657"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-06 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5848"
+            },
+            {
+                "field": "volume",
+                "value": "2593843077"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-05 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "10165"
+            },
+            {
+                "field": "volume",
+                "value": "426108620"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-04 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3085"
+            },
+            {
+                "field": "volume",
+                "value": "124380704"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-03 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4735"
+            },
+            {
+                "field": "volume",
+                "value": "365629031"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-02 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4656"
+            },
+            {
+                "field": "volume",
+                "value": "365177599"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-10-01 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5893"
+            },
+            {
+                "field": "volume",
+                "value": "520832910"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-30 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "9163"
+            },
+            {
+                "field": "volume",
+                "value": "2452683663"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-29 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "8469"
+            },
+            {
+                "field": "volume",
+                "value": "2367207024"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-28 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "10386"
+            },
+            {
+                "field": "volume",
+                "value": "4367023823"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-27 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4603"
+            },
+            {
+                "field": "volume",
+                "value": "655560690"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-26 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "7994"
+            },
+            {
+                "field": "volume",
+                "value": "775049462"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-25 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "8356"
+            },
+            {
+                "field": "volume",
+                "value": "3971636717"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-24 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "16934"
+            },
+            {
+                "field": "volume",
+                "value": "4127588738"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-23 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4425"
+            },
+            {
+                "field": "volume",
+                "value": "783247592"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-22 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "11130"
+            },
+            {
+                "field": "volume",
+                "value": "1100285240"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-21 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "9131"
+            },
+            {
+                "field": "volume",
+                "value": "840127666"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-20 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4173"
+            },
+            {
+                "field": "volume",
+                "value": "1158868104"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-19 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2758"
+            },
+            {
+                "field": "volume",
+                "value": "233004292"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-18 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5957"
+            },
+            {
+                "field": "volume",
+                "value": "1260540739"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-17 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "6770"
+            },
+            {
+                "field": "volume",
+                "value": "2399414598"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-16 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "9831"
+            },
+            {
+                "field": "volume",
+                "value": "418038370"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-15 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5164"
+            },
+            {
+                "field": "volume",
+                "value": "1534905518"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-14 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "9186"
+            },
+            {
+                "field": "volume",
+                "value": "3016579958"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-13 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "11511"
+            },
+            {
+                "field": "volume",
+                "value": "99248853"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-12 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "16173"
+            },
+            {
+                "field": "volume",
+                "value": "2494146583"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-11 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "7050"
+            },
+            {
+                "field": "volume",
+                "value": "5590358296"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-10 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4282"
+            },
+            {
+                "field": "volume",
+                "value": "461536761"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-09 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3679"
+            },
+            {
+                "field": "volume",
+                "value": "910108097"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-08 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2459"
+            },
+            {
+                "field": "volume",
+                "value": "260952611"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-07 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "10257"
+            },
+            {
+                "field": "volume",
+                "value": "2679060280"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-06 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2799"
+            },
+            {
+                "field": "volume",
+                "value": "113560772"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-05 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3077"
+            },
+            {
+                "field": "volume",
+                "value": "143815647"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-04 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4607"
+            },
+            {
+                "field": "volume",
+                "value": "427534278"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-03 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4413"
+            },
+            {
+                "field": "volume",
+                "value": "564826119"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-02 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "6653"
+            },
+            {
+                "field": "volume",
+                "value": "480509695"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-09-01 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4662"
+            },
+            {
+                "field": "volume",
+                "value": "332243936"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-31 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "8870"
+            },
+            {
+                "field": "volume",
+                "value": "452672942"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-30 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "6250"
+            },
+            {
+                "field": "volume",
+                "value": "204890687"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-29 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "6066"
+            },
+            {
+                "field": "volume",
+                "value": "1111083463"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-28 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5808"
+            },
+            {
+                "field": "volume",
+                "value": "4806087485"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-27 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4444"
+            },
+            {
+                "field": "volume",
+                "value": "780370776"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-26 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "12041"
+            },
+            {
+                "field": "volume",
+                "value": "1608476771"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-25 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3189"
+            },
+            {
+                "field": "volume",
+                "value": "253583049"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-24 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "19773"
+            },
+            {
+                "field": "volume",
+                "value": "1329644444"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-23 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4542"
+            },
+            {
+                "field": "volume",
+                "value": "167540843"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-22 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "1853"
+            },
+            {
+                "field": "volume",
+                "value": "133202336"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-21 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2877"
+            },
+            {
+                "field": "volume",
+                "value": "225288995"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-20 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "10585"
+            },
+            {
+                "field": "volume",
+                "value": "2279245569"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-19 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5126"
+            },
+            {
+                "field": "volume",
+                "value": "780848271"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-18 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5647"
+            },
+            {
+                "field": "volume",
+                "value": "999273680"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-17 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "11531"
+            },
+            {
+                "field": "volume",
+                "value": "1946823018"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-16 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3675"
+            },
+            {
+                "field": "volume",
+                "value": "729544903"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-15 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2547"
+            },
+            {
+                "field": "volume",
+                "value": "151396629"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-14 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4981"
+            },
+            {
+                "field": "volume",
+                "value": "1250884334"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-13 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2742"
+            },
+            {
+                "field": "volume",
+                "value": "512003551"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-12 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3025"
+            },
+            {
+                "field": "volume",
+                "value": "395667340"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-11 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2771"
+            },
+            {
+                "field": "volume",
+                "value": "116867493"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-10 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "19811"
+            },
+            {
+                "field": "volume",
+                "value": "1291262763"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-09 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "6369"
+            },
+            {
+                "field": "volume",
+                "value": "167551453"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-08 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "9983"
+            },
+            {
+                "field": "volume",
+                "value": "587086054"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-07 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5102"
+            },
+            {
+                "field": "volume",
+                "value": "512300636"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-06 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4805"
+            },
+            {
+                "field": "volume",
+                "value": "76296488"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-05 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "8296"
+            },
+            {
+                "field": "volume",
+                "value": "728758715"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-04 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "6224"
+            },
+            {
+                "field": "volume",
+                "value": "1237911626"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-03 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "6936"
+            },
+            {
+                "field": "volume",
+                "value": "336400333"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-02 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "7158"
+            },
+            {
+                "field": "volume",
+                "value": "207254415"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-08-01 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4825"
+            },
+            {
+                "field": "volume",
+                "value": "340348408"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-31 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "6083"
+            },
+            {
+                "field": "volume",
+                "value": "1368125813"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-30 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3609"
+            },
+            {
+                "field": "volume",
+                "value": "2517007427"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-29 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "4524"
+            },
+            {
+                "field": "volume",
+                "value": "778731479"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-28 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "101555"
+            },
+            {
+                "field": "volume",
+                "value": "10016989327"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-27 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "37680"
+            },
+            {
+                "field": "volume",
+                "value": "3537449987"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-26 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2702"
+            },
+            {
+                "field": "volume",
+                "value": "36948041"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-25 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "1876"
+            },
+            {
+                "field": "volume",
+                "value": "75513730"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-24 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5355"
+            },
+            {
+                "field": "volume",
+                "value": "718321949"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-23 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "9857"
+            },
+            {
+                "field": "volume",
+                "value": "3751856507"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-22 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "7195"
+            },
+            {
+                "field": "volume",
+                "value": "3698717365"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-21 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "5044"
+            },
+            {
+                "field": "volume",
+                "value": "718276152"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-20 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "7030"
+            },
+            {
+                "field": "volume",
+                "value": "335202648"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-19 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "1669"
+            },
+            {
+                "field": "volume",
+                "value": "111268125"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-18 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2807"
+            },
+            {
+                "field": "volume",
+                "value": "327225328"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
+                "value": "2026-07-17 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "3371"
+            },
+            {
+                "field": "volume",
+                "value": "1088287292"
             }
         ],
         [
@@ -29,18 +5754,22 @@
             },
             {
                 "field": "calls",
-                "value": "26"
+                "value": "280"
             },
             {
                 "field": "volume",
-                "value": "941078"
+                "value": "8484280"
             }
         ]
     ],
     "statistics": {
-        "recordsMatched": 146.0,
-        "recordsScanned": 3770113.0,
-        "bytesScanned": 4464646035.0
+        "recordsMatched": 3273687.0,
+        "recordsScanned": 12467015.0,
+        "estimatedRecordsSkipped": 4955.0,
+        "bytesScanned": 11727435060.0,
+        "estimatedBytesSkipped": 3895441.0,
+        "logGroupsScanned": 1.0,
+        "resultCount": 320.0
     },
     "status": "Complete"
 }

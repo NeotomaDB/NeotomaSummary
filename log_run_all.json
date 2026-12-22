@@ -3,1536 +3,6 @@
     [
       {
         "field": "date",
-        "value": "2025-11-09"
-      },
-      {
-        "field": "calls",
-        "value": "385"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "227"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-10"
-      },
-      {
-        "field": "calls",
-        "value": "20882"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "17393"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-10"
-      },
-      {
-        "field": "calls",
-        "value": "4901"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "4857"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-11"
-      },
-      {
-        "field": "calls",
-        "value": "12428"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "10958"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-11"
-      },
-      {
-        "field": "calls",
-        "value": "5692"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "5326"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-12"
-      },
-      {
-        "field": "calls",
-        "value": "10545"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "8804"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-12"
-      },
-      {
-        "field": "calls",
-        "value": "2084"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "2054"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-13"
-      },
-      {
-        "field": "calls",
-        "value": "13755"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "11721"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-13"
-      },
-      {
-        "field": "calls",
-        "value": "3226"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "3180"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-14"
-      },
-      {
-        "field": "calls",
-        "value": "15008"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "13382"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-14"
-      },
-      {
-        "field": "calls",
-        "value": "471"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "401"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-15"
-      },
-      {
-        "field": "calls",
-        "value": "12259"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "10574"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-15"
-      },
-      {
-        "field": "calls",
-        "value": "719"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "71"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-16"
-      },
-      {
-        "field": "calls",
-        "value": "7325"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "5754"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-16"
-      },
-      {
-        "field": "calls",
-        "value": "340"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "306"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-17"
-      },
-      {
-        "field": "calls",
-        "value": "21968"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "18115"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-17"
-      },
-      {
-        "field": "calls",
-        "value": "1190"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "1173"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-18"
-      },
-      {
-        "field": "calls",
-        "value": "26885"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "22011"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-18"
-      },
-      {
-        "field": "calls",
-        "value": "3593"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "3556"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-19"
-      },
-      {
-        "field": "calls",
-        "value": "31213"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "26049"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-19"
-      },
-      {
-        "field": "calls",
-        "value": "3111"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "2946"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-20"
-      },
-      {
-        "field": "calls",
-        "value": "21550"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "19049"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-20"
-      },
-      {
-        "field": "calls",
-        "value": "1390"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "1389"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-21"
-      },
-      {
-        "field": "calls",
-        "value": "11648"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "9785"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-21"
-      },
-      {
-        "field": "calls",
-        "value": "547"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "545"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-22"
-      },
-      {
-        "field": "calls",
-        "value": "10463"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "8526"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-22"
-      },
-      {
-        "field": "calls",
-        "value": "651"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "460"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-23"
-      },
-      {
-        "field": "calls",
-        "value": "26291"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "22125"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-23"
-      },
-      {
-        "field": "calls",
-        "value": "3000"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "2825"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-24"
-      },
-      {
-        "field": "calls",
-        "value": "49163"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "41532"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-24"
-      },
-      {
-        "field": "calls",
-        "value": "1122"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "1118"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-25"
-      },
-      {
-        "field": "calls",
-        "value": "33587"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "29801"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-25"
-      },
-      {
-        "field": "calls",
-        "value": "769"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "634"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-26"
-      },
-      {
-        "field": "calls",
-        "value": "13640"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "12544"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-26"
-      },
-      {
-        "field": "calls",
-        "value": "1047"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "912"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-27"
-      },
-      {
-        "field": "calls",
-        "value": "9960"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "7902"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-27"
-      },
-      {
-        "field": "calls",
-        "value": "24"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "18"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-28"
-      },
-      {
-        "field": "calls",
-        "value": "9823"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "8358"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-28"
-      },
-      {
-        "field": "calls",
-        "value": "408"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "398"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-29"
-      },
-      {
-        "field": "calls",
-        "value": "9682"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "8277"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-29"
-      },
-      {
-        "field": "calls",
-        "value": "629"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "452"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-30"
-      },
-      {
-        "field": "calls",
-        "value": "9425"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "7856"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-11-30"
-      },
-      {
-        "field": "calls",
-        "value": "1021"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "971"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-01"
-      },
-      {
-        "field": "calls",
-        "value": "13631"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "9738"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-01"
-      },
-      {
-        "field": "calls",
-        "value": "858"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "832"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-02"
-      },
-      {
-        "field": "calls",
-        "value": "15556"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "11538"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-02"
-      },
-      {
-        "field": "calls",
-        "value": "429"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "332"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-03"
-      },
-      {
-        "field": "calls",
-        "value": "22133"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "20261"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-03"
-      },
-      {
-        "field": "calls",
-        "value": "1102"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "470"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-04"
-      },
-      {
-        "field": "calls",
-        "value": "27420"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "23134"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-04"
-      },
-      {
-        "field": "calls",
-        "value": "1066"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "701"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-05"
-      },
-      {
-        "field": "calls",
-        "value": "7996"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "6412"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-05"
-      },
-      {
-        "field": "calls",
-        "value": "212"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "194"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-06"
-      },
-      {
-        "field": "calls",
-        "value": "8430"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "7203"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-06"
-      },
-      {
-        "field": "calls",
-        "value": "29"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "22"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-07"
-      },
-      {
-        "field": "calls",
-        "value": "15570"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "13948"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-07"
-      },
-      {
-        "field": "calls",
-        "value": "925"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "863"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-08"
-      },
-      {
-        "field": "calls",
-        "value": "7185"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "5381"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-08"
-      },
-      {
-        "field": "calls",
-        "value": "437"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "211"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-09"
-      },
-      {
-        "field": "calls",
-        "value": "9082"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "7763"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-09"
-      },
-      {
-        "field": "calls",
-        "value": "1952"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "1642"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-10"
-      },
-      {
-        "field": "calls",
-        "value": "10757"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "9565"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-10"
-      },
-      {
-        "field": "calls",
-        "value": "753"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "729"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-11"
-      },
-      {
-        "field": "calls",
-        "value": "12532"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "11006"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-11"
-      },
-      {
-        "field": "calls",
-        "value": "2417"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "2280"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-12"
-      },
-      {
-        "field": "calls",
-        "value": "18312"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "14493"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-12"
-      },
-      {
-        "field": "calls",
-        "value": "1575"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "1450"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-13"
-      },
-      {
-        "field": "calls",
-        "value": "22764"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "19311"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-13"
-      },
-      {
-        "field": "calls",
-        "value": "1833"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "216"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-14"
-      },
-      {
-        "field": "calls",
-        "value": "17717"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "15826"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-14"
-      },
-      {
-        "field": "calls",
-        "value": "1042"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "935"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-15"
-      },
-      {
-        "field": "calls",
-        "value": "12879"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "11224"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-15"
-      },
-      {
-        "field": "calls",
-        "value": "3499"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "3407"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-16"
-      },
-      {
-        "field": "calls",
-        "value": "10637"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "6810"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-16"
-      },
-      {
-        "field": "calls",
-        "value": "3310"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "3019"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-17"
-      },
-      {
-        "field": "calls",
-        "value": "16225"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "13224"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-17"
-      },
-      {
-        "field": "calls",
-        "value": "2204"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "1561"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-18"
-      },
-      {
-        "field": "calls",
-        "value": "12605"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "11131"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-18"
-      },
-      {
-        "field": "calls",
-        "value": "1483"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "1466"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-19"
-      },
-      {
-        "field": "calls",
-        "value": "4405"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "3382"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-19"
-      },
-      {
-        "field": "calls",
-        "value": "375"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "354"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-20"
-      },
-      {
-        "field": "calls",
-        "value": "4688"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "3657"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-20"
-      },
-      {
-        "field": "calls",
-        "value": "325"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "131"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-21"
-      },
-      {
-        "field": "calls",
-        "value": "7174"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "6032"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-prod"
-      }
-    ],
-    [
-      {
-        "field": "date",
-        "value": "2025-12-21"
-      },
-      {
-        "field": "calls",
-        "value": "1114"
-      },
-      {
-        "field": "calls_2xx",
-        "value": "1006"
-      },
-      {
-        "field": "service",
-        "value": "neoapi-tprod"
-      }
-    ],
-    [
-      {
-        "field": "date",
         "value": "2025-12-22"
       },
       {
@@ -8845,11 +7315,5843 @@
       },
       {
         "field": "calls",
-        "value": "25"
+        "value": "34231"
       },
       {
         "field": "calls_2xx",
-        "value": "23"
+        "value": "26159"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-13"
+      },
+      {
+        "field": "calls",
+        "value": "5021"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "4613"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-14"
+      },
+      {
+        "field": "calls",
+        "value": "19338"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "16281"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-14"
+      },
+      {
+        "field": "calls",
+        "value": "5994"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "5819"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-15"
+      },
+      {
+        "field": "calls",
+        "value": "11730"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "8305"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-15"
+      },
+      {
+        "field": "calls",
+        "value": "1589"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1270"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-16"
+      },
+      {
+        "field": "calls",
+        "value": "10679"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "8052"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-16"
+      },
+      {
+        "field": "calls",
+        "value": "1742"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1025"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-17"
+      },
+      {
+        "field": "calls",
+        "value": "11931"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "8530"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-17"
+      },
+      {
+        "field": "calls",
+        "value": "855"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "529"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-18"
+      },
+      {
+        "field": "calls",
+        "value": "7347"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "5668"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-18"
+      },
+      {
+        "field": "calls",
+        "value": "730"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "371"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-19"
+      },
+      {
+        "field": "calls",
+        "value": "14662"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "11214"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-19"
+      },
+      {
+        "field": "calls",
+        "value": "1656"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1454"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-20"
+      },
+      {
+        "field": "calls",
+        "value": "17751"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "13426"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-20"
+      },
+      {
+        "field": "calls",
+        "value": "858"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "642"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-21"
+      },
+      {
+        "field": "calls",
+        "value": "15063"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "11486"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-21"
+      },
+      {
+        "field": "calls",
+        "value": "1328"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "738"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-22"
+      },
+      {
+        "field": "calls",
+        "value": "21103"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "11574"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-22"
+      },
+      {
+        "field": "calls",
+        "value": "4004"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "3584"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-23"
+      },
+      {
+        "field": "calls",
+        "value": "18891"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "15674"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-23"
+      },
+      {
+        "field": "calls",
+        "value": "1645"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "912"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-24"
+      },
+      {
+        "field": "calls",
+        "value": "14096"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "8828"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-24"
+      },
+      {
+        "field": "calls",
+        "value": "2074"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1298"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-25"
+      },
+      {
+        "field": "calls",
+        "value": "10537"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "7934"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-25"
+      },
+      {
+        "field": "calls",
+        "value": "1288"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1129"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-26"
+      },
+      {
+        "field": "calls",
+        "value": "15996"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "13406"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-26"
+      },
+      {
+        "field": "calls",
+        "value": "1782"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1105"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-27"
+      },
+      {
+        "field": "calls",
+        "value": "140604"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "137423"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-27"
+      },
+      {
+        "field": "calls",
+        "value": "3994"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "3531"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-28"
+      },
+      {
+        "field": "calls",
+        "value": "14210"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "10872"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-28"
+      },
+      {
+        "field": "calls",
+        "value": "2115"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1853"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-29"
+      },
+      {
+        "field": "calls",
+        "value": "11660"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "8463"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-29"
+      },
+      {
+        "field": "calls",
+        "value": "2650"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1689"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-30"
+      },
+      {
+        "field": "calls",
+        "value": "21695"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "15571"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-30"
+      },
+      {
+        "field": "calls",
+        "value": "2763"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2491"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-31"
+      },
+      {
+        "field": "calls",
+        "value": "18208"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "14641"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-07-31"
+      },
+      {
+        "field": "calls",
+        "value": "2650"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2468"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-01"
+      },
+      {
+        "field": "calls",
+        "value": "22567"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "17984"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-01"
+      },
+      {
+        "field": "calls",
+        "value": "762"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "523"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-02"
+      },
+      {
+        "field": "calls",
+        "value": "25930"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "19965"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-02"
+      },
+      {
+        "field": "calls",
+        "value": "2838"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2064"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-03"
+      },
+      {
+        "field": "calls",
+        "value": "19817"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "14760"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-03"
+      },
+      {
+        "field": "calls",
+        "value": "5002"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "4284"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-04"
+      },
+      {
+        "field": "calls",
+        "value": "27311"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "20507"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-04"
+      },
+      {
+        "field": "calls",
+        "value": "5086"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "4810"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-05"
+      },
+      {
+        "field": "calls",
+        "value": "26975"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "20624"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-05"
+      },
+      {
+        "field": "calls",
+        "value": "2748"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2136"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-06"
+      },
+      {
+        "field": "calls",
+        "value": "28897"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "21870"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-06"
+      },
+      {
+        "field": "calls",
+        "value": "605"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "133"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-07"
+      },
+      {
+        "field": "calls",
+        "value": "32136"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "25154"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-07"
+      },
+      {
+        "field": "calls",
+        "value": "2213"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1207"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-08"
+      },
+      {
+        "field": "calls",
+        "value": "26679"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "20320"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-08"
+      },
+      {
+        "field": "calls",
+        "value": "3957"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "3767"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-09"
+      },
+      {
+        "field": "calls",
+        "value": "43355"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "35161"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-09"
+      },
+      {
+        "field": "calls",
+        "value": "4686"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "4169"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-10"
+      },
+      {
+        "field": "calls",
+        "value": "12699"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "9613"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-10"
+      },
+      {
+        "field": "calls",
+        "value": "7671"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "7417"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-11"
+      },
+      {
+        "field": "calls",
+        "value": "14408"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "10437"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-11"
+      },
+      {
+        "field": "calls",
+        "value": "7776"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "7727"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-12"
+      },
+      {
+        "field": "calls",
+        "value": "14039"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "9654"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-12"
+      },
+      {
+        "field": "calls",
+        "value": "2955"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2314"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-13"
+      },
+      {
+        "field": "calls",
+        "value": "14540"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "11306"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-13"
+      },
+      {
+        "field": "calls",
+        "value": "6203"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "5780"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-14"
+      },
+      {
+        "field": "calls",
+        "value": "12118"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "8624"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-14"
+      },
+      {
+        "field": "calls",
+        "value": "2096"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1475"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-15"
+      },
+      {
+        "field": "calls",
+        "value": "12385"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "9130"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-15"
+      },
+      {
+        "field": "calls",
+        "value": "649"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "85"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-16"
+      },
+      {
+        "field": "calls",
+        "value": "21298"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "17941"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-16"
+      },
+      {
+        "field": "calls",
+        "value": "2351"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1496"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-17"
+      },
+      {
+        "field": "calls",
+        "value": "16188"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "12322"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-17"
+      },
+      {
+        "field": "calls",
+        "value": "4496"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "3849"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-18"
+      },
+      {
+        "field": "calls",
+        "value": "15650"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "12312"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-18"
+      },
+      {
+        "field": "calls",
+        "value": "3054"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2584"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-19"
+      },
+      {
+        "field": "calls",
+        "value": "21700"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "18353"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-19"
+      },
+      {
+        "field": "calls",
+        "value": "5478"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "4903"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-20"
+      },
+      {
+        "field": "calls",
+        "value": "12756"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "9622"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-20"
+      },
+      {
+        "field": "calls",
+        "value": "1702"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1372"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-21"
+      },
+      {
+        "field": "calls",
+        "value": "11029"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "7589"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-21"
+      },
+      {
+        "field": "calls",
+        "value": "838"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "337"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-22"
+      },
+      {
+        "field": "calls",
+        "value": "14736"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "10923"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-22"
+      },
+      {
+        "field": "calls",
+        "value": "1463"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "785"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-23"
+      },
+      {
+        "field": "calls",
+        "value": "32372"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "26383"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-23"
+      },
+      {
+        "field": "calls",
+        "value": "3427"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2836"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-24"
+      },
+      {
+        "field": "calls",
+        "value": "14641"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "10276"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-24"
+      },
+      {
+        "field": "calls",
+        "value": "4712"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "3619"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-25"
+      },
+      {
+        "field": "calls",
+        "value": "20946"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "16479"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-25"
+      },
+      {
+        "field": "calls",
+        "value": "3234"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2317"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-26"
+      },
+      {
+        "field": "calls",
+        "value": "20233"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "15531"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-26"
+      },
+      {
+        "field": "calls",
+        "value": "6001"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "4818"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-27"
+      },
+      {
+        "field": "calls",
+        "value": "21512"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "14057"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-27"
+      },
+      {
+        "field": "calls",
+        "value": "1686"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "861"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-28"
+      },
+      {
+        "field": "calls",
+        "value": "15416"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "11918"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-28"
+      },
+      {
+        "field": "calls",
+        "value": "5194"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "4046"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-29"
+      },
+      {
+        "field": "calls",
+        "value": "14933"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "11675"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-29"
+      },
+      {
+        "field": "calls",
+        "value": "1303"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "502"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-30"
+      },
+      {
+        "field": "calls",
+        "value": "23918"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "19051"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-30"
+      },
+      {
+        "field": "calls",
+        "value": "1857"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1185"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-31"
+      },
+      {
+        "field": "calls",
+        "value": "15613"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "12178"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-08-31"
+      },
+      {
+        "field": "calls",
+        "value": "3970"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "3016"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-01"
+      },
+      {
+        "field": "calls",
+        "value": "20937"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "16720"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-01"
+      },
+      {
+        "field": "calls",
+        "value": "2729"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2362"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-02"
+      },
+      {
+        "field": "calls",
+        "value": "16757"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "13001"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-02"
+      },
+      {
+        "field": "calls",
+        "value": "4198"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "3245"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-03"
+      },
+      {
+        "field": "calls",
+        "value": "15392"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "12530"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-03"
+      },
+      {
+        "field": "calls",
+        "value": "3766"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "3704"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-04"
+      },
+      {
+        "field": "calls",
+        "value": "12952"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "9978"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-04"
+      },
+      {
+        "field": "calls",
+        "value": "1212"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1180"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-05"
+      },
+      {
+        "field": "calls",
+        "value": "11029"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "7500"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-05"
+      },
+      {
+        "field": "calls",
+        "value": "1304"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1019"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-06"
+      },
+      {
+        "field": "calls",
+        "value": "24474"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "17307"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-06"
+      },
+      {
+        "field": "calls",
+        "value": "2347"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2141"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-07"
+      },
+      {
+        "field": "calls",
+        "value": "12095"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "7550"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-07"
+      },
+      {
+        "field": "calls",
+        "value": "1532"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "931"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-08"
+      },
+      {
+        "field": "calls",
+        "value": "15416"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "9798"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-08"
+      },
+      {
+        "field": "calls",
+        "value": "4446"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "4420"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-09"
+      },
+      {
+        "field": "calls",
+        "value": "17640"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "11463"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-09"
+      },
+      {
+        "field": "calls",
+        "value": "1118"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "890"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-10"
+      },
+      {
+        "field": "calls",
+        "value": "20941"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "14882"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-10"
+      },
+      {
+        "field": "calls",
+        "value": "1923"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1439"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-11"
+      },
+      {
+        "field": "calls",
+        "value": "27360"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "20266"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-11"
+      },
+      {
+        "field": "calls",
+        "value": "3574"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "3391"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-12"
+      },
+      {
+        "field": "calls",
+        "value": "23214"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "18749"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-12"
+      },
+      {
+        "field": "calls",
+        "value": "2849"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2084"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-13"
+      },
+      {
+        "field": "calls",
+        "value": "21750"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "14962"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-13"
+      },
+      {
+        "field": "calls",
+        "value": "3729"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "3521"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-14"
+      },
+      {
+        "field": "calls",
+        "value": "18915"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "12979"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-14"
+      },
+      {
+        "field": "calls",
+        "value": "866"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "853"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-15"
+      },
+      {
+        "field": "calls",
+        "value": "21038"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "16221"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-15"
+      },
+      {
+        "field": "calls",
+        "value": "4412"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "4276"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-16"
+      },
+      {
+        "field": "calls",
+        "value": "18018"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "13204"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-16"
+      },
+      {
+        "field": "calls",
+        "value": "2366"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2064"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-17"
+      },
+      {
+        "field": "calls",
+        "value": "23622"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "17657"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-17"
+      },
+      {
+        "field": "calls",
+        "value": "2935"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2560"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-18"
+      },
+      {
+        "field": "calls",
+        "value": "13059"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "9002"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-18"
+      },
+      {
+        "field": "calls",
+        "value": "843"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "785"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-19"
+      },
+      {
+        "field": "calls",
+        "value": "14512"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "10372"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-19"
+      },
+      {
+        "field": "calls",
+        "value": "821"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "809"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-20"
+      },
+      {
+        "field": "calls",
+        "value": "25860"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "18037"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-20"
+      },
+      {
+        "field": "calls",
+        "value": "3569"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2367"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-21"
+      },
+      {
+        "field": "calls",
+        "value": "26479"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "20791"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-21"
+      },
+      {
+        "field": "calls",
+        "value": "5815"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "5502"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-22"
+      },
+      {
+        "field": "calls",
+        "value": "19807"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "14982"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-22"
+      },
+      {
+        "field": "calls",
+        "value": "6949"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "6117"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-23"
+      },
+      {
+        "field": "calls",
+        "value": "31919"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "22349"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-23"
+      },
+      {
+        "field": "calls",
+        "value": "5332"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "4363"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-24"
+      },
+      {
+        "field": "calls",
+        "value": "23478"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "18316"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-24"
+      },
+      {
+        "field": "calls",
+        "value": "7417"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "7103"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-25"
+      },
+      {
+        "field": "calls",
+        "value": "23359"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "17500"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-25"
+      },
+      {
+        "field": "calls",
+        "value": "2557"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1516"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-26"
+      },
+      {
+        "field": "calls",
+        "value": "14422"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "11206"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-26"
+      },
+      {
+        "field": "calls",
+        "value": "2165"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1084"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-27"
+      },
+      {
+        "field": "calls",
+        "value": "27757"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "20543"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-27"
+      },
+      {
+        "field": "calls",
+        "value": "5693"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "4735"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-28"
+      },
+      {
+        "field": "calls",
+        "value": "47502"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "24741"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-28"
+      },
+      {
+        "field": "calls",
+        "value": "4511"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "3932"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-29"
+      },
+      {
+        "field": "calls",
+        "value": "24134"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "18617"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-29"
+      },
+      {
+        "field": "calls",
+        "value": "5214"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "4118"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-30"
+      },
+      {
+        "field": "calls",
+        "value": "21742"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "17445"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-09-30"
+      },
+      {
+        "field": "calls",
+        "value": "1380"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "867"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-01"
+      },
+      {
+        "field": "calls",
+        "value": "22197"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "17322"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-01"
+      },
+      {
+        "field": "calls",
+        "value": "3201"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2132"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-02"
+      },
+      {
+        "field": "calls",
+        "value": "20194"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "15817"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-02"
+      },
+      {
+        "field": "calls",
+        "value": "619"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "340"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-03"
+      },
+      {
+        "field": "calls",
+        "value": "13080"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "9402"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-03"
+      },
+      {
+        "field": "calls",
+        "value": "394"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "72"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-04"
+      },
+      {
+        "field": "calls",
+        "value": "26309"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "18745"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-04"
+      },
+      {
+        "field": "calls",
+        "value": "5571"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "4331"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-05"
+      },
+      {
+        "field": "calls",
+        "value": "24232"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "12232"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-05"
+      },
+      {
+        "field": "calls",
+        "value": "1491"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1346"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-06"
+      },
+      {
+        "field": "calls",
+        "value": "25418"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "18629"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-06"
+      },
+      {
+        "field": "calls",
+        "value": "1321"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "754"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-07"
+      },
+      {
+        "field": "calls",
+        "value": "30391"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "23964"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-07"
+      },
+      {
+        "field": "calls",
+        "value": "3184"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2540"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-08"
+      },
+      {
+        "field": "calls",
+        "value": "17524"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "12848"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-08"
+      },
+      {
+        "field": "calls",
+        "value": "1617"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1397"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-09"
+      },
+      {
+        "field": "calls",
+        "value": "25801"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "17447"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-09"
+      },
+      {
+        "field": "calls",
+        "value": "700"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "74"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-10"
+      },
+      {
+        "field": "calls",
+        "value": "35015"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "30234"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-10"
+      },
+      {
+        "field": "calls",
+        "value": "417"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "161"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-11"
+      },
+      {
+        "field": "calls",
+        "value": "36882"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "25302"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-11"
+      },
+      {
+        "field": "calls",
+        "value": "1287"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "886"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-12"
+      },
+      {
+        "field": "calls",
+        "value": "30235"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "18918"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-12"
+      },
+      {
+        "field": "calls",
+        "value": "1280"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "473"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-13"
+      },
+      {
+        "field": "calls",
+        "value": "26550"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "14118"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-13"
+      },
+      {
+        "field": "calls",
+        "value": "1478"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1056"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-14"
+      },
+      {
+        "field": "calls",
+        "value": "97780"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "75629"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-14"
+      },
+      {
+        "field": "calls",
+        "value": "2905"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1342"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-15"
+      },
+      {
+        "field": "calls",
+        "value": "86217"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "65732"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-15"
+      },
+      {
+        "field": "calls",
+        "value": "1826"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1527"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-16"
+      },
+      {
+        "field": "calls",
+        "value": "116335"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "66102"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-16"
+      },
+      {
+        "field": "calls",
+        "value": "2483"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2016"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-17"
+      },
+      {
+        "field": "calls",
+        "value": "197567"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "47291"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-17"
+      },
+      {
+        "field": "calls",
+        "value": "1440"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "896"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-18"
+      },
+      {
+        "field": "calls",
+        "value": "42568"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "31104"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-18"
+      },
+      {
+        "field": "calls",
+        "value": "1546"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "912"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-19"
+      },
+      {
+        "field": "calls",
+        "value": "33156"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "19900"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-19"
+      },
+      {
+        "field": "calls",
+        "value": "1964"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1775"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-20"
+      },
+      {
+        "field": "calls",
+        "value": "56574"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "45633"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-20"
+      },
+      {
+        "field": "calls",
+        "value": "1608"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1421"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-21"
+      },
+      {
+        "field": "calls",
+        "value": "28498"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "19766"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-21"
+      },
+      {
+        "field": "calls",
+        "value": "2442"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1938"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-22"
+      },
+      {
+        "field": "calls",
+        "value": "33029"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "26877"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-22"
+      },
+      {
+        "field": "calls",
+        "value": "1007"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "777"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-23"
+      },
+      {
+        "field": "calls",
+        "value": "39038"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "33070"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-23"
+      },
+      {
+        "field": "calls",
+        "value": "284"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "133"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-24"
+      },
+      {
+        "field": "calls",
+        "value": "26351"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "12125"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-24"
+      },
+      {
+        "field": "calls",
+        "value": "106"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "20"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-25"
+      },
+      {
+        "field": "calls",
+        "value": "24895"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "19994"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-25"
+      },
+      {
+        "field": "calls",
+        "value": "2193"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2086"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-26"
+      },
+      {
+        "field": "calls",
+        "value": "16669"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "12035"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-26"
+      },
+      {
+        "field": "calls",
+        "value": "1916"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1670"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-27"
+      },
+      {
+        "field": "calls",
+        "value": "94103"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "74776"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-27"
+      },
+      {
+        "field": "calls",
+        "value": "1291"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1246"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-28"
+      },
+      {
+        "field": "calls",
+        "value": "27835"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "18295"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-28"
+      },
+      {
+        "field": "calls",
+        "value": "3643"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "3260"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-29"
+      },
+      {
+        "field": "calls",
+        "value": "22631"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "17743"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-29"
+      },
+      {
+        "field": "calls",
+        "value": "2305"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2220"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-30"
+      },
+      {
+        "field": "calls",
+        "value": "40041"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "34536"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-30"
+      },
+      {
+        "field": "calls",
+        "value": "2760"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2448"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-31"
+      },
+      {
+        "field": "calls",
+        "value": "19728"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "15628"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-10-31"
+      },
+      {
+        "field": "calls",
+        "value": "1306"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1286"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-01"
+      },
+      {
+        "field": "calls",
+        "value": "39850"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "31801"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-01"
+      },
+      {
+        "field": "calls",
+        "value": "1380"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1025"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-02"
+      },
+      {
+        "field": "calls",
+        "value": "46459"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "38783"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-02"
+      },
+      {
+        "field": "calls",
+        "value": "6089"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "5213"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-03"
+      },
+      {
+        "field": "calls",
+        "value": "95696"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "75661"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-03"
+      },
+      {
+        "field": "calls",
+        "value": "4800"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "4420"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-04"
+      },
+      {
+        "field": "calls",
+        "value": "98968"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "80960"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-04"
+      },
+      {
+        "field": "calls",
+        "value": "6819"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "6636"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-05"
+      },
+      {
+        "field": "calls",
+        "value": "49061"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "37529"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-05"
+      },
+      {
+        "field": "calls",
+        "value": "3127"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "3021"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-06"
+      },
+      {
+        "field": "calls",
+        "value": "26863"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "21757"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-06"
+      },
+      {
+        "field": "calls",
+        "value": "1579"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1388"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-07"
+      },
+      {
+        "field": "calls",
+        "value": "35713"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "30089"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-07"
+      },
+      {
+        "field": "calls",
+        "value": "2879"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2503"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-08"
+      },
+      {
+        "field": "calls",
+        "value": "50524"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "40817"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-08"
+      },
+      {
+        "field": "calls",
+        "value": "1125"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "767"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-09"
+      },
+      {
+        "field": "calls",
+        "value": "53667"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "47292"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-09"
+      },
+      {
+        "field": "calls",
+        "value": "6130"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "5382"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-10"
+      },
+      {
+        "field": "calls",
+        "value": "58769"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "49992"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-10"
+      },
+      {
+        "field": "calls",
+        "value": "2275"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2205"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-11"
+      },
+      {
+        "field": "calls",
+        "value": "39098"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "33311"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-11"
+      },
+      {
+        "field": "calls",
+        "value": "3028"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2782"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-12"
+      },
+      {
+        "field": "calls",
+        "value": "38378"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "33343"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-12"
+      },
+      {
+        "field": "calls",
+        "value": "1301"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1289"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-13"
+      },
+      {
+        "field": "calls",
+        "value": "49654"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "30397"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-13"
+      },
+      {
+        "field": "calls",
+        "value": "657"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "395"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-14"
+      },
+      {
+        "field": "calls",
+        "value": "43871"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "36433"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-14"
+      },
+      {
+        "field": "calls",
+        "value": "833"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "539"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-15"
+      },
+      {
+        "field": "calls",
+        "value": "34093"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "29314"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-15"
+      },
+      {
+        "field": "calls",
+        "value": "1592"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1003"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-16"
+      },
+      {
+        "field": "calls",
+        "value": "105079"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "98179"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-16"
+      },
+      {
+        "field": "calls",
+        "value": "4921"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "4522"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-17"
+      },
+      {
+        "field": "calls",
+        "value": "26288"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "20024"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-17"
+      },
+      {
+        "field": "calls",
+        "value": "2428"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2055"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-18"
+      },
+      {
+        "field": "calls",
+        "value": "65333"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "55060"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-18"
+      },
+      {
+        "field": "calls",
+        "value": "1500"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1192"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-19"
+      },
+      {
+        "field": "calls",
+        "value": "49551"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "39887"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-19"
+      },
+      {
+        "field": "calls",
+        "value": "4417"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "4174"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-20"
+      },
+      {
+        "field": "calls",
+        "value": "64206"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "52671"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-20"
+      },
+      {
+        "field": "calls",
+        "value": "2015"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1966"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-21"
+      },
+      {
+        "field": "calls",
+        "value": "50175"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "38248"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-21"
+      },
+      {
+        "field": "calls",
+        "value": "1382"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1264"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-22"
+      },
+      {
+        "field": "calls",
+        "value": "66995"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "55303"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-22"
+      },
+      {
+        "field": "calls",
+        "value": "1852"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1587"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-23"
+      },
+      {
+        "field": "calls",
+        "value": "61947"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "49719"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-23"
+      },
+      {
+        "field": "calls",
+        "value": "9188"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "8945"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-24"
+      },
+      {
+        "field": "calls",
+        "value": "72607"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "58652"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-24"
+      },
+      {
+        "field": "calls",
+        "value": "2373"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1653"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-25"
+      },
+      {
+        "field": "calls",
+        "value": "65302"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "48064"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-25"
+      },
+      {
+        "field": "calls",
+        "value": "1435"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "923"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-26"
+      },
+      {
+        "field": "calls",
+        "value": "102560"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "87358"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-26"
+      },
+      {
+        "field": "calls",
+        "value": "716"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "332"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-27"
+      },
+      {
+        "field": "calls",
+        "value": "65304"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "51779"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-27"
+      },
+      {
+        "field": "calls",
+        "value": "268"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "17"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-28"
+      },
+      {
+        "field": "calls",
+        "value": "54101"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "39903"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-28"
+      },
+      {
+        "field": "calls",
+        "value": "771"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "343"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-29"
+      },
+      {
+        "field": "calls",
+        "value": "62110"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "47053"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-29"
+      },
+      {
+        "field": "calls",
+        "value": "3210"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2715"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-30"
+      },
+      {
+        "field": "calls",
+        "value": "58238"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "45417"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-11-30"
+      },
+      {
+        "field": "calls",
+        "value": "2035"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1769"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-01"
+      },
+      {
+        "field": "calls",
+        "value": "63879"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "47371"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-01"
+      },
+      {
+        "field": "calls",
+        "value": "892"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "837"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-02"
+      },
+      {
+        "field": "calls",
+        "value": "70910"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "51159"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-02"
+      },
+      {
+        "field": "calls",
+        "value": "2131"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1883"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-03"
+      },
+      {
+        "field": "calls",
+        "value": "46979"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "33810"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-03"
+      },
+      {
+        "field": "calls",
+        "value": "5330"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "4633"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-04"
+      },
+      {
+        "field": "calls",
+        "value": "49329"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "37149"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-04"
+      },
+      {
+        "field": "calls",
+        "value": "1908"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1729"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-05"
+      },
+      {
+        "field": "calls",
+        "value": "56051"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "44099"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-05"
+      },
+      {
+        "field": "calls",
+        "value": "836"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "520"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-06"
+      },
+      {
+        "field": "calls",
+        "value": "41062"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "32879"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-06"
+      },
+      {
+        "field": "calls",
+        "value": "3379"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2980"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-07"
+      },
+      {
+        "field": "calls",
+        "value": "39782"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "30291"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-07"
+      },
+      {
+        "field": "calls",
+        "value": "957"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "825"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-08"
+      },
+      {
+        "field": "calls",
+        "value": "47491"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "36687"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-08"
+      },
+      {
+        "field": "calls",
+        "value": "1189"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "881"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-09"
+      },
+      {
+        "field": "calls",
+        "value": "44317"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "34402"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-09"
+      },
+      {
+        "field": "calls",
+        "value": "2249"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1569"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-10"
+      },
+      {
+        "field": "calls",
+        "value": "48607"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "36474"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-10"
+      },
+      {
+        "field": "calls",
+        "value": "2234"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2106"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-11"
+      },
+      {
+        "field": "calls",
+        "value": "53177"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "42362"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-11"
+      },
+      {
+        "field": "calls",
+        "value": "1269"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1161"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-12"
+      },
+      {
+        "field": "calls",
+        "value": "49708"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "40250"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-12"
+      },
+      {
+        "field": "calls",
+        "value": "588"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "390"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-13"
+      },
+      {
+        "field": "calls",
+        "value": "62587"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "52708"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-13"
+      },
+      {
+        "field": "calls",
+        "value": "2209"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1995"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-14"
+      },
+      {
+        "field": "calls",
+        "value": "49376"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "39049"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-14"
+      },
+      {
+        "field": "calls",
+        "value": "4833"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "4518"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-15"
+      },
+      {
+        "field": "calls",
+        "value": "40368"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "33222"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-15"
+      },
+      {
+        "field": "calls",
+        "value": "1289"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1116"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-16"
+      },
+      {
+        "field": "calls",
+        "value": "77891"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "59197"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-16"
+      },
+      {
+        "field": "calls",
+        "value": "3221"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2985"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-17"
+      },
+      {
+        "field": "calls",
+        "value": "65470"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "54965"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-17"
+      },
+      {
+        "field": "calls",
+        "value": "6256"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "5562"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-18"
+      },
+      {
+        "field": "calls",
+        "value": "57624"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "48613"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-18"
+      },
+      {
+        "field": "calls",
+        "value": "1148"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "1029"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-19"
+      },
+      {
+        "field": "calls",
+        "value": "75351"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "63148"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-19"
+      },
+      {
+        "field": "calls",
+        "value": "755"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "522"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-20"
+      },
+      {
+        "field": "calls",
+        "value": "54035"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "48639"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-20"
+      },
+      {
+        "field": "calls",
+        "value": "1389"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "964"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-21"
+      },
+      {
+        "field": "calls",
+        "value": "166708"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "154519"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-prod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-21"
+      },
+      {
+        "field": "calls",
+        "value": "2426"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "2034"
+      },
+      {
+        "field": "service",
+        "value": "neoapi-tprod"
+      }
+    ],
+    [
+      {
+        "field": "date",
+        "value": "2026-12-22"
+      },
+      {
+        "field": "calls",
+        "value": "8247"
+      },
+      {
+        "field": "calls_2xx",
+        "value": "8047"
       },
       {
         "field": "service",

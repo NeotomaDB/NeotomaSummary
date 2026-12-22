@@ -14,15 +14,29 @@ fi
 # Refresh the CloudWatch-derived data. These need AWS creds in the environment (us-east-2).
 #   run_cloudwatchquery_partial.sh -> log_run_all.json (App Runner metrics: daily totals, full history)
 #   run_cloudwatchquery.sh         -> log_run.json, log_run_calls.json (App Runner JSON logs: rich, since 2026-07-16)
-bash run_cloudwatchquery_partial.sh
-bash run_cloudwatchquery.sh
+bash run_cloudwatchquery_partial.sh || exit 1
+bash run_cloudwatchquery.sh || exit 1
+
+# Strip any password values from the downloaded log data before R reads it.
+bash redact_logs.sh || exit 1
+
+# Keep a dated copy of this run. StateoftheDB.Rmd / .html stay as the most recent version.
+archive_report() {
+    local stamp
+    stamp=$(date +%Y%m%d)
+    mkdir -p olderReports
+    cp StateoftheDB.Rmd "olderReports/${stamp}_StateoftheDB.Rmd"
+    cp StateoftheDB.html "olderReports/${stamp}_StateoftheDB.html"
+}
 
 if [ "$1" == "local" ]; then
     echo "Running against the local DB ($USER@$HOST:$PORT/$DBNAME)."
-    Rscript -e "rmarkdown::render('StateoftheDB.Rmd')"
+    Rscript -e "rmarkdown::render('StateoftheDB.Rmd')" || exit 1
+    archive_report
 else
     echo "Running against the remote ($USER@$HOST:$PORT/$DBNAME)."
-    Rscript -e "rmarkdown::render('StateoftheDB.Rmd')"
+    Rscript -e "rmarkdown::render('StateoftheDB.Rmd')" || exit 1
+    archive_report
     git add --all
     git commit -m "Running the build"
     git push
