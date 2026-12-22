@@ -7,4 +7,8 @@ ceiwww/*
 .Rproj.user
 
 logs/
+log_run_bots.json
+log_run_bot_paths.json
+log_run_clients.json
+log_run_bot_clients.json
 *.md

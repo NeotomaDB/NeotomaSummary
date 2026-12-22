@@ -5,7 +5,9 @@
 ## and "2xxStatusResponses" (successful calls, comparable to the old status=200
 ## filter) instead.
 
-start=`date -u -v-1y +"%Y-%m-%dT%H:%M:%SZ"`
+export AWS_DEFAULT_REGION="${AWS_DEFAULT_REGION:-us-east-2}"
+# GNU date (Linux) first, BSD date (macOS) otherwise
+start=`date -u -d '1 year ago' +"%Y-%m-%dT%H:%M:%SZ" 2>/dev/null || date -u -v-1y +"%Y-%m-%dT%H:%M:%SZ"`
 end=`date -u +"%Y-%m-%dT%H:%M:%SZ"`
 
 points='[]'

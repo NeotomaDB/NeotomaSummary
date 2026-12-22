@@ -2,6 +2,11 @@ install.packages("pacman", repos = "http://cran.us.r-project.org")
 pacman::p_load(
     forcats,
     rmarkdown,
+    dotenv,
+    svglite,
+    tidyr,
+    stringr,
+    leaflet.providers,
     purrr,
     RPostgres,
     DT,
@@ -14,4 +19,5 @@ pacman::p_load(
     geojsonsf,
     sf,
     lubridate,
+    snakecase,
     scales)

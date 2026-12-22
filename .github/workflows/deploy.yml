@@ -1,0 +1,111 @@
+name: Build State of the DB report
+
+# Runs buildStats.sh: refresh the CloudWatch-derived data, render StateoftheDB.Rmd,
+# then commit + push the rendered report and refreshed log_run*.json.
+# See .claude/tasks/credentials_task.md for the secrets and setup this needs.
+
+on:
+  workflow_dispatch: {}          # run on demand from the Actions tab
+  schedule:
+    # 18:00 UTC on days 28-31 (leaves room if GitHub starts the run late); the check job lets only the last day of the month through.
+    - cron: '0 18 28-31 * *'
+
+# buildStats.sh commits + pushes back to the repo.
+# id-token lets the job assume an AWS role through OIDC (no stored access keys).
+permissions:
+  contents: write
+  id-token: write
+
+# Don't let a scheduled run and a manual run stomp on each other.
+concurrency:
+  group: build-stats
+  cancel-in-progress: false
+
+jobs:
+  # cron cannot say "last day of the month", so check whether tomorrow is the 1st.
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.day.outputs.run }}
+    steps:
+      - id: day
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = "workflow_dispatch" ] || [ "$(date -u -d tomorrow +%d)" = "01" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  build:
+    needs: check
+    if: needs.check.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    # Same R base the Dockerfile uses (R + tidyverse + rmarkdown + pandoc + sf/geospatial).
+    container:
+      image: rocker/geospatial:latest
+    env:
+      AWS_DEFAULT_REGION: us-east-2
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install jq, the AWS CLI and the Session Manager plugin
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends jq curl unzip
+          curl -sSfL "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o /tmp/awscliv2.zip
+          unzip -q /tmp/awscliv2.zip -d /tmp
+          /tmp/aws/install
+          curl -sSfL "https://s3.amazonaws.com/session-manager-downloads/plugin/latest/ubuntu_64bit/session-manager-plugin.deb" -o /tmp/ssm-plugin.deb
+          dpkg -i /tmp/ssm-plugin.deb
+
+      - name: Configure AWS credentials via OIDC
+        uses: aws-actions/configure-aws-credentials@v5
+        with:
+          role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
+          aws-region: us-east-2
+          role-duration-seconds: 3600
+
+      - name: Install R packages
+        run: Rscript requirements-src.R
+
+      - name: Write .env for the build
+        env:
+          DBNAME: ${{ secrets.DBNAME }}
+          DBUSER: ${{ secrets.DBUSER }}
+          DBPASSWORD: ${{ secrets.DBPASSWORD }}
+          BOT_IPS: ${{ secrets.BOT_IPS }}
+        run: |
+          {
+            echo "DBNAME='$DBNAME'"
+            echo "HOST=localhost"
+            echo "PORT=5555"
+            echo "USER='$DBUSER'"
+            echo "PASSWORD='$DBPASSWORD'"
+            echo "BOT_IPS='$BOT_IPS'"
+          } > .env
+
+      - name: Configure git for the commit buildStats.sh makes
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+
+      # The database is only reachable through the jump host. Session Manager forwards the port
+      # using the OIDC role, so no SSH key or open inbound port is needed.
+      - name: Build (open tunnel, refresh CloudWatch data, render report, commit + push)
+        shell: bash
+        env:
+          JUMP_INSTANCE_ID: ${{ secrets.JUMP_INSTANCE_ID }}
+          RDS_HOST: ${{ secrets.RDS_HOSTNAME }}
+        run: |
+          aws ssm start-session --target "$JUMP_INSTANCE_ID" \
+              --document-name AWS-StartPortForwardingSessionToRemoteHost \
+              --parameters "host=$RDS_HOST,portNumber=5432,localPortNumber=5555" > /tmp/ssm.log 2>&1 &
+          for i in $(seq 1 30); do
+            (echo > /dev/tcp/localhost/5555) 2>/dev/null && break
+            sleep 2
+          done
+          (echo > /dev/tcp/localhost/5555) 2>/dev/null || { echo "Tunnel did not open"; exit 1; }
+          bash buildStats.sh
