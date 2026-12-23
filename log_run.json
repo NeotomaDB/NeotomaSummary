@@ -8,15 +8,33 @@
             },
             {
                 "field": "date",
+                "value": "2026-12-23 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "2483"
+            },
+            {
+                "field": "volume",
+                "value": "1233070682"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "1"
+            },
+            {
+                "field": "date",
                 "value": "2026-12-22 00:00:00.000"
             },
             {
                 "field": "calls",
-                "value": "8521"
+                "value": "8677"
             },
             {
                 "field": "volume",
-                "value": "2235366102"
+                "value": "2307336504"
             }
         ],
         [
@@ -2888,15 +2906,33 @@
             },
             {
                 "field": "date",
+                "value": "2026-12-23 00:00:00.000"
+            },
+            {
+                "field": "calls",
+                "value": "28426"
+            },
+            {
+                "field": "volume",
+                "value": "4534899626"
+            }
+        ],
+        [
+            {
+                "field": "explorerCall",
+                "value": "0"
+            },
+            {
+                "field": "date",
                 "value": "2026-12-22 00:00:00.000"
             },
             {
                 "field": "calls",
-                "value": "160357"
+                "value": "242475"
             },
             {
                 "field": "volume",
-                "value": "12198810379"
+                "value": "18410957972"
             }
         ],
         [
@@ -5763,13 +5799,13 @@
         ]
     ],
     "statistics": {
-        "recordsMatched": 3298768.0,
-        "recordsScanned": 12527490.0,
-        "estimatedRecordsSkipped": 4955.0,
-        "bytesScanned": 11748320018.0,
-        "estimatedBytesSkipped": 3895441.0,
+        "recordsMatched": 3411951.0,
+        "recordsScanned": 12756768.0,
+        "estimatedRecordsSkipped": 5238.0,
+        "bytesScanned": 11842927270.0,
+        "estimatedBytesSkipped": 3992876.0,
         "logGroupsScanned": 1.0,
-        "resultCount": 320.0
+        "resultCount": 322.0
     },
     "status": "Complete"
 }
