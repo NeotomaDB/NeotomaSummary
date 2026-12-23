@@ -33,7 +33,7 @@ p_load(lubridate, RPostgres, DT, ggplot2,
        httr, jsonlite, dplyr, leaflet, geojsonsf, sf, purrr, forcats, scales,
        leaflet.providers, dotenv, snakecase)
 
-load_dot_env()
+if (file.exists('.env')) load_dot_env()
 
 lastdate <- today() - years(1)
 
@@ -97,8 +97,17 @@ shape <- newSites %>% stringr::str_detect('Polygon')
 
 sf <- geojson_sf(newSites) %>% sf::st_cast("POINT")
 
+# CARTO basemaps need a key (CARTO_KEY in .env); without one, use Esri's light grey map.
+basemap <- function(map) {
+  key <- Sys.getenv("CARTO_KEY")
+  if (!nzchar(key)) return(addProviderTiles(map, providers$Esri.WorldGrayCanvas))
+  addTiles(map,
+    urlTemplate = paste0("https://basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}.png?key=", key),
+    attribution = "&copy; OpenStreetMap contributors, &copy; CARTO")
+}
+
 map <- leaflet::leaflet(sf) %>% 
-  addProviderTiles(providers$CartoDB.Positron) %>%
+  basemap() %>%
   leaflet::addCircleMarkers(color='red',
                             stroke = FALSE,
                             fillOpacity = 0.6,
@@ -298,7 +307,6 @@ ggplot(pullLogRich) +
            stat = 'identity') +
   scale_fill_viridis_d() +
   theme_tufte() +
-  scale_y_sqrt() +
   labs(y = 'Total API Calls by Day', x= 'Date of API Access')
 
 ```

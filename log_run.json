@@ -12,11 +12,11 @@
             },
             {
                 "field": "calls",
-                "value": "8223"
+                "value": "8521"
             },
             {
                 "field": "volume",
-                "value": "2126574218"
+                "value": "2235366102"
             }
         ],
         [
@@ -2892,11 +2892,11 @@
             },
             {
                 "field": "calls",
-                "value": "135574"
+                "value": "160357"
             },
             {
                 "field": "volume",
-                "value": "10966640118"
+                "value": "12198810379"
             }
         ],
         [
@@ -5763,10 +5763,10 @@
         ]
     ],
     "statistics": {
-        "recordsMatched": 3273687.0,
-        "recordsScanned": 12467015.0,
+        "recordsMatched": 3298768.0,
+        "recordsScanned": 12527490.0,
         "estimatedRecordsSkipped": 4955.0,
-        "bytesScanned": 11727435060.0,
+        "bytesScanned": 11748320018.0,
         "estimatedBytesSkipped": 3895441.0,
         "logGroupsScanned": 1.0,
         "resultCount": 320.0

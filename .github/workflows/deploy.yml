@@ -60,31 +60,8 @@ jobs:
           curl -sSfL "https://s3.amazonaws.com/session-manager-downloads/plugin/latest/ubuntu_64bit/session-manager-plugin.deb" -o /tmp/ssm-plugin.deb
           dpkg -i /tmp/ssm-plugin.deb
 
-      - name: Configure AWS credentials via OIDC
-        uses: aws-actions/configure-aws-credentials@v5
-        with:
-          role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
-          aws-region: us-east-2
-          role-duration-seconds: 3600
-
       - name: Install R packages
         run: Rscript requirements-src.R
-
-      - name: Write .env for the build
-        env:
-          DBNAME: ${{ secrets.DBNAME }}
-          DBUSER: ${{ secrets.DBUSER }}
-          DBPASSWORD: ${{ secrets.DBPASSWORD }}
-          BOT_IPS: ${{ secrets.BOT_IPS }}
-        run: |
-          {
-            echo "DBNAME='$DBNAME'"
-            echo "HOST=localhost"
-            echo "PORT=5555"
-            echo "USER='$DBUSER'"
-            echo "PASSWORD='$DBPASSWORD'"
-            echo "BOT_IPS='$BOT_IPS'"
-          } > .env
 
       - name: Configure git for the commit buildStats.sh makes
         run: |
@@ -92,20 +69,28 @@ jobs:
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
 
+      - name: Configure AWS credentials via OIDC
+        uses: aws-actions/configure-aws-credentials@v5
+        with:
+          role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
+          aws-region: us-east-2
+          # The log queries can take most of an hour. The role's maximum session duration must allow this.
+          role-duration-seconds: 7200
+
       # The database is only reachable through the jump host. Session Manager forwards the port
       # using the OIDC role, so no SSH key or open inbound port is needed.
-      - name: Build (open tunnel, refresh CloudWatch data, render report, commit + push)
+      - name: Build (refresh CloudWatch data, open tunnel, render report, commit + push)
         shell: bash
         env:
           JUMP_INSTANCE_ID: ${{ secrets.JUMP_INSTANCE_ID }}
           RDS_HOST: ${{ secrets.RDS_HOSTNAME }}
+          # Passed as environment variables (no .env file), so that any character in a password is safe.
+          DBNAME: ${{ secrets.DBNAME }}
+          HOST: localhost
+          PORT: 5555
+          USER: ${{ secrets.DBUSER }}
+          PASSWORD: ${{ secrets.DBPASSWORD }}
+          BOT_IPS: ${{ secrets.BOT_IPS }}
+          CARTO_KEY: ${{ secrets.CARTO_KEY }}
         run: |
-          aws ssm start-session --target "$JUMP_INSTANCE_ID" \
-              --document-name AWS-StartPortForwardingSessionToRemoteHost \
-              --parameters "host=$RDS_HOST,portNumber=5432,localPortNumber=5555" > /tmp/ssm.log 2>&1 &
-          for i in $(seq 1 30); do
-            (echo > /dev/tcp/localhost/5555) 2>/dev/null && break
-            sleep 2
-          done
-          (echo > /dev/tcp/localhost/5555) 2>/dev/null || { echo "Tunnel did not open"; exit 1; }
           bash buildStats.sh
