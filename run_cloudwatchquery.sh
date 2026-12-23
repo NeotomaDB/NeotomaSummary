@@ -17,9 +17,10 @@ set -euo pipefail
 
 REGION=us-east-2
 
-## start of the query window: one year back (plain arithmetic so it works on macOS and Linux)
-now() { date -u +%s; }
-YEAR=31536000
+## One query window for every query, so that the bot summaries can be subtracted from the totals.
+## One year back (plain arithmetic so it works on macOS and Linux).
+END_TIME=$(date -u +%s)
+START_TIME=$(( END_TIME - 31536000 ))
 
 ## Potential bot clients: user agents that say so, plus any addresses listed in BOT_IPS
 ## (comma separated, set in .env so that no address is committed).
@@ -56,8 +57,8 @@ run_insights() {  # $1 = log group, $2 = query string, $3 = output file
   local qid status
   qid=$(aws logs start-query --region "$REGION" \
       --log-group-name "$1" \
-      --start-time "$(( $(now) - YEAR ))" \
-      --end-time "$(now)" \
+      --start-time "$START_TIME" \
+      --end-time "$END_TIME" \
       --query-string "$2" \
       --query 'queryId' --output text)
   echo "Query started (id: $qid) -> $3, please hold ..."
